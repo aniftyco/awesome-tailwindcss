@@ -81,6 +81,7 @@
 - 🌐 [Gimli Tailwind](https://chromewebstore.google.com/detail/gimli-tailwind/fojckembkmaoehhmkiomebhkcengcljl) - Smart tools for Tailwind CSS as a browser extension.
 - 🌐 [CSS Variables Editor](https://www.cssvariables.com) - AI-powered Chrome extension for managing colors in daisyUI and shadcn/ui.
 - 🌐 [DivMagic](https://divmagic.com) - Copy any web element and style as Tailwind CSS component.
+- - 🌐🌍 [PRISM CSS](https://prism-css.drops.sh) - Inspect any live web element and convert styles to clean Tailwind CSS v4, `@theme` tokens, and AI specs.
 
 
 ## UI libraries, components & templates
